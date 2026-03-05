@@ -1,0 +1,34 @@
+{
+  "name": "opendiff",
+  "version": "0.1.0",
+  "description": "OpenCode plugin for terminal-based diff review with inline comments and subagent dispatch",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsdown src/index.ts --format esm --dts",
+    "dev": "tsdown src/index.ts --format esm --dts --watch",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm run build"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "diff",
+    "code-review",
+    "tuicr",
+    "inline-comments"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@opencode-ai/plugin": "latest"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.10",
+    "@types/node": "^25.3.3",
+    "tsdown": "^0.12.0",
+    "typescript": "^5.7.0"
+  }
+}
